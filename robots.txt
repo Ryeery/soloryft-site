@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ryeery.github.io/soloryft-site/sitemap.xml
